@@ -91,9 +91,3 @@ A Smart Home Energy Advisor Agent built using IBM Watsonx.ai and the Granite AI 
 
 ## ⚖️ License
 This project is licensed under the MIT License and intended for educational and demonstrative purposes only.
-
-## 🔗 Connect with Me
-- LinkedIn: [https://www.linkedin.com/in/your-profile](https://www.linkedin.com/in/your-profile)
-- GitHub: [https://github.com/yourusername](https://github.com/yourusername)
-# Smart_Home_Energy_Advisor_AI_Agent
-# Smart_Home_Energy_Advisor_AI_Agent
